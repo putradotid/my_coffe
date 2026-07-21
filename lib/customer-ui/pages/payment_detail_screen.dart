@@ -1,5 +1,5 @@
-import 'package:coffe_shop/customer-ui/pages/app_main_screen.dart';
-import 'package:coffe_shop/customer-ui/provider/cart_provider.dart';
+import 'package:my_coffe/customer-ui/pages/app_main_screen.dart';
+import 'package:my_coffe/customer-ui/provider/cart_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

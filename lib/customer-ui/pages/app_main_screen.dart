@@ -1,5 +1,5 @@
-import 'package:coffe_shop/customer-ui/colors.dart';
-import 'package:coffe_shop/customer-ui/models/icon_model.dart';
+import 'package:my_coffe/customer-ui/colors.dart';
+import 'package:my_coffe/customer-ui/models/icon_model.dart';
 import 'package:flutter/material.dart';
 
 class CoffeeAppMainScreen extends StatefulWidget {

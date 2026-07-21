@@ -1,5 +1,5 @@
-import 'package:coffe_shop/customer-ui/pages/signup.dart';
-import 'package:coffe_shop/customer-ui/pages/app_main_screen.dart'
+import 'package:my_coffe/customer-ui/pages/signup.dart';
+import 'package:my_coffe/customer-ui/pages/app_main_screen.dart'
     show CoffeeAppMainScreen;
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;

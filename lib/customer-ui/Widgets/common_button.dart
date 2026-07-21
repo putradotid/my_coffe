@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:coffe_shop/customer-ui/colors.dart';
+import 'package:my_coffe/customer-ui/colors.dart';
 
 class CommonButton extends StatelessWidget {
   final String title;

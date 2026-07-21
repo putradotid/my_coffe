@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 // import 'package:http/http.dart' as http;
 // import 'dart:convert';
-import 'package:iconsax/iconsax.dart';
+import 'package:iconsax_flutter/iconsax_flutter.dart';
 import 'package:readmore/readmore.dart';
 
 // --- PLACEHOLDER & DATA MODEL ---
@@ -139,7 +139,7 @@ class _CoffeeDetailScreenState extends State<CoffeeDetailScreen> {
                     Row(
                       children: [
                         const Icon(
-                          Iconsax.star1,
+                          Iconsax.star,
                           color: Colors.yellow,
                           size: 22,
                         ),

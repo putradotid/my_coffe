@@ -1,6 +1,6 @@
-import 'package:coffe_shop/admin-ui/screens/notification_screen.dart';
-import 'package:coffe_shop/customer-ui/models/pesanan.dart';
-import 'package:coffe_shop/customer-ui/services/pesanan_service.dart';
+import 'package:my_coffe/admin-ui/screens/notification_screen.dart';
+import 'package:my_coffe/customer-ui/models/pesanan.dart';
+import 'package:my_coffe/customer-ui/services/pesanan_service.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'screens/input_coffee_screen.dart';

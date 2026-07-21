@@ -1,11 +1,11 @@
-import 'package:coffe_shop/customer-ui/models/user_profile.dart';
-import 'package:coffe_shop/customer-ui/pages/login.dart';
-import 'package:coffe_shop/customer-ui/pages/purchase_history_screen.dart';
-import 'package:coffe_shop/customer-ui/services/api_service.dart';
+import 'package:my_coffe/customer-ui/models/user_profile.dart';
+import 'package:my_coffe/customer-ui/pages/login.dart';
+import 'package:my_coffe/customer-ui/pages/purchase_history_screen.dart';
+import 'package:my_coffe/customer-ui/services/api_service.dart';
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:coffe_shop/customer-ui/pages/change_password_screen.dart';
+import 'package:my_coffe/customer-ui/pages/change_password_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});

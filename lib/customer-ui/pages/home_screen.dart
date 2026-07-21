@@ -2,9 +2,9 @@
 
 // --- TAMBAHAN ---
 // Impor yang dibutuhkan untuk state management dan halaman keranjang
-import 'package:coffe_shop/customer-ui/pages/shopping_screen.dart';
-import 'package:coffe_shop/customer-ui/provider/cart_provider.dart';
-// import 'package:coffe_shop/providers/cart_provider.dart';
+import 'package:my_coffe/customer-ui/pages/shopping_screen.dart';
+import 'package:my_coffe/customer-ui/provider/cart_provider.dart';
+// import 'package:my_coffe/providers/cart_provider.dart';
 import 'package:provider/provider.dart';
 // --- AKHIR TAMBAHAN ---
 

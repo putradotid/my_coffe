@@ -1,6 +1,6 @@
 // import 'package:coffe_shop/pages/app_main_screen.dart';
-import 'package:coffe_shop/customer-ui/Widgets/common_button.dart';
-import 'package:coffe_shop/customer-ui/pages/login.dart';
+import 'package:my_coffe/customer-ui/Widgets/common_button.dart';
+import 'package:my_coffe/customer-ui/pages/login.dart';
 import 'package:flutter/material.dart';
 // import 'package:coffe_shop/pages/login.dart';
 
